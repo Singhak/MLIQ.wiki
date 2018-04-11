@@ -16,6 +16,7 @@
 
   * **Stacking**: 
     * In stacking multiple layers of machine learning models are placed one over another where each of the models passes their predictions to the model in the layer above it and the top layer model takes decisions based on the outputs of the models in layers below it.
+    * The basic idea is to train machine learning algorithms with training dataset and then generate a new dataset with these models. Then this new dataset is used as input for the combiner machine learning algorithm.
 
 ### 3. Advantages and Disadvantages of ensembling
   * **Advantages**
