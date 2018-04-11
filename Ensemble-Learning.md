@@ -1,4 +1,4 @@
-1. What is ensembling?
+### 1. What is ensembling?
 > In general, ensembling is a technique of combining two or more algorithms of similar or dissimilar types called base learners.
 
 > This is done to make a more robust system which incorporates the predictions from all the base learners.
