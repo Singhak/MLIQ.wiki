@@ -86,6 +86,22 @@
 
 ![Recall](https://github.com/Singhak/MLIQ/blob/master/specificity.png)
 
+## F1 Score:
+- F1 Score is used to measure a test’s accuracy
+- F1 Score is the Harmonic Mean between precision and recall.
+- The range for F1 Score is [0, 1]. It tells you how precise your classifier is (how many instances it classifies correctly), as well as how robust it is (it does not miss a significant number of instances).
+- `F1 Score = 2 * Precision * Recall / (Precision + Recall)`
+- If one number is really small between precision and recall, the F1 Score kind of raises a flag and is more closer to the smaller number than the bigger one,
+
+## Area Under Curve
+- This is a commonly used graph that summarizes the performance of a classifier over all possible thresholds.
+- AUC is the area under the curve of plot False Positive Rate vs True Positive Rate at different points in [0, 1]
+- AUC has a range of [0, 1]. The greater the value, the better is the performance of our model.
+
+![ROC](https://github.com/Singhak/MLIQ/blob/master/Roc.png)
+- The false positive rate is on the X-axis and the true positive rate is on the Y-axis. 
+- The diagonal line of x = y represents the expected performance of a random model, so a usable model's curve should be above that line.
+
 [Article Source1](https://towardsdatascience.com/metrics-to-evaluate-your-machine-learning-algorithm-f10ba6e38234)
 
 [Article Source2](https://medium.com/greyatom/performance-metrics-for-classification-problems-in-machine-learning-part-i-b085d432082b)
