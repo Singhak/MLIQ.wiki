@@ -14,6 +14,8 @@
     * Exploratory analyses alone should not be used for generalizing and/or predicting
     * Type of data set applied to: Census and Convenience Sample Data Set (typically non-uniform) – a random sample with many variables measured
 
+
+
 1. **Inferential**: Aims to test theories about the nature of the world in general (or some part of it) based on samples of “subjects” taken from the world (or some part of it). That is, use a relatively small sample of data to say something about a bigger population.
 
     * Inference is commonly the goal of statistical models
@@ -43,3 +45,5 @@
     * Generally the random component of the data is measurement error
     * If the equations are known but the parameters are not, they may be inferred with data analysis
     * Type of data set applied to: Randomized Trial Data Set – data about all components of the system
+
+[Article Source](https://datascientistinsights.com/2013/01/29/six-types-of-analyses-every-data-scientist-should-know/)
